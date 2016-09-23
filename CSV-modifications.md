@@ -1,5 +1,3 @@
-# CSV modifications
-
 In order to customize this tool to your need, you can, add or remove some tools. To do so, you only need to work in the CSV file `gitList.csv`.
 The file have the following patterns:
 
