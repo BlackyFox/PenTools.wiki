@@ -14,4 +14,4 @@ This tool is provided "as is", without any guaranty of any kind, always check wh
   -c, --configure       auto configure the tools
 ```
 
-## [[CSV modifications|csv-mod]]
+## [[CSV modifications|CSV-modifications]]
